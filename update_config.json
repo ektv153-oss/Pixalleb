@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "versionName": "2.2.1",
   "versionCode": 2026010121,
   "apkUrl": "https://github.com/ektv153-oss/Pixalleb/releases/download/v2.1.9/EX.Pixalleb_2.1.9_sign.apk",
@@ -7,6 +7,6 @@
   "message": "নতুন ভার্সন প্রস্তুত আছে। আপডেট বাটনে চাপ দিলেই ডাউনলোড শুরু হবে।",
   "releaseNotes": "সর্বশেষ ভার্সন ব্যবহার করতে এখনই আপডেট করুন। ডাউনলোড শেষ হলে Android ইনস্টল করার অনুমতি চাইবে।",
   "buttonText": "আপডেট করুন নতুন ভার্সন",
-  "forceUpdate": true,
-  "updatedAt": "2026-12-09T11:43:50.521Z"
+  "forceUpdate": false,
+  "updatedAt": "2026-12-09T11:44:54.224Z"
 }
