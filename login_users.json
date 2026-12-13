@@ -1,15 +1,17 @@
 {
-  "users": {},
+  "users": {
+    "erfanmahmud12": "approved"
+  },
   "settings": {
     "profilePhoto": true,
-    "singleDevice": true,
+    "singleDevice": false,
     "unknownWarning": true,
-    "waitTimer": false,
+    "waitTimer": true,
     "soundVibrate": true,
-    "adminMessage": false,
+    "adminMessage": true,
     "adminContact": "",
-    "notice": "Approve হতে ১-৩ মিনিট সময় লাগতে পা্রে",
-    "theme": "green"
+    "notice": "",
+    "theme": "orange"
   },
-  "updatedAt": "2026-12-13T14:07:30.027Z"
+  "updatedAt": "2026-12-13T14:26:56.534Z"
 }
