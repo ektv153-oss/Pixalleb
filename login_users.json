@@ -1,8 +1,15 @@
 {
-  "users": {
-    "erfanmahmud12": "approved",
-    "ashasan8797": "approved",
-    "sumonhassin": "approved"
+  "users": {},
+  "settings": {
+    "profilePhoto": true,
+    "singleDevice": true,
+    "unknownWarning": true,
+    "waitTimer": false,
+    "soundVibrate": true,
+    "adminMessage": false,
+    "adminContact": "",
+    "notice": "Approve হতে ১-৩ মিনিট সময় লাগতে পা্রে",
+    "theme": "green"
   },
-  "updatedAt": "2026-12-13T13:59:33.796Z"
+  "updatedAt": "2026-12-13T14:07:30.027Z"
 }
