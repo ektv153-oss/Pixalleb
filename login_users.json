@@ -4,14 +4,14 @@
   },
   "settings": {
     "profilePhoto": true,
-    "singleDevice": false,
+    "singleDevice": true,
     "unknownWarning": true,
-    "waitTimer": true,
+    "waitTimer": false,
     "soundVibrate": true,
-    "adminMessage": true,
+    "adminMessage": false,
     "adminContact": "",
-    "notice": "",
-    "theme": "orange"
+    "notice": "Approve হতে ১-৩ মিনিট সময় লাগতে পা্রে",
+    "theme": "green"
   },
-  "updatedAt": "2026-12-13T14:26:56.534Z"
+  "updatedAt": "2026-12-13T14:28:08.667Z"
 }
