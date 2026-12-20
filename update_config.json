@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "versionName": "2.2.0",
   "versionCode": 2026010120,
   "apkUrl": "https:\/\/raw.githubusercontent.com\/ektv153-oss\/Pixalleb\/main\/apk\/EX.Pixalleb_2.2.0.apk",
@@ -9,5 +9,5 @@
   "buttonText": "আপডেট করুন নতুন ভার্সন",
   "forceUpdate": true,
   "apkSize": 18870429,
-  "updatedAt": 1797769652116
+  "updatedAt": 1797769698755
 }
