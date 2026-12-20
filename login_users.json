@@ -1,7 +1,7 @@
 {
   "users": {
     "ashasan8797": "approved",
-    "erfanmahmud12": "pending"
+    "erfanmahmud12": "approved"
   },
   "settings": {
     "profilePhoto": true,
@@ -14,5 +14,5 @@
     "notice": "Approve হতে ১-৩ মিনিট সময় লাগতে পা্রে",
     "theme": "blue"
   },
-  "updatedAt": 1797771844384
+  "updatedAt": 1797771853862
 }
