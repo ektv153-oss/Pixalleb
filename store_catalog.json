@@ -1142,6 +1142,15 @@
       "thumb": "store/emoji/emojis-1-png.png",
       "size": 21111,
       "addedAt": "2026-12-18T18:38:36.449Z"
+    },
+    {
+      "id": "1797738734272dbjgrn",
+      "category": "shape",
+      "name": "10413130",
+      "file": "store/shape/1797738734272_10413130.png",
+      "thumb": "store/shape/1797738734272_thumb_1000017619.png",
+      "size": 1172,
+      "addedAt": "2026-12-20T03:52:14.274Z"
     }
   ]
 }
