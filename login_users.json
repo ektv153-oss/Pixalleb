@@ -3,7 +3,7 @@
     "ashasan8797": "approved",
     "erfanmahmud12": {
       "status": "approved",
-      "verified": false
+      "verified": true
     }
   },
   "settings": {
@@ -17,5 +17,5 @@
     "notice": "Approve হতে ১-৩ মিনিট সময় লাগতে পা্রে",
     "theme": "blue"
   },
-  "updatedAt": 1797778715252
+  "updatedAt": 1797790339420
 }
