@@ -1,7 +1,10 @@
 {
   "users": {
     "ashasan8797": "approved",
-    "erfanmahmud12": "approved"
+    "erfanmahmud12": {
+      "status": "approved",
+      "verified": true
+    }
   },
   "settings": {
     "profilePhoto": true,
@@ -14,5 +17,5 @@
     "notice": "Approve হতে ১-৩ মিনিট সময় লাগতে পা্রে",
     "theme": "blue"
   },
-  "updatedAt": 1797771860079
+  "updatedAt": 1797777326315
 }
