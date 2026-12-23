@@ -1296,6 +1296,16 @@
       "captionCategory": "ভালোবাসা",
       "size": 0,
       "addedAt": 1798029927810
+    },
+    {
+      "id": "caption_1798029939590",
+      "category": "caption",
+      "type": "caption",
+      "name": "কি",
+      "text": "কি",
+      "captionCategory": "ভালোবাসা",
+      "size": 0,
+      "addedAt": 1798029939590
     }
   ]
 }
