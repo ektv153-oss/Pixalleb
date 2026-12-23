@@ -1286,6 +1286,16 @@
       "thumb": "store\/png\/1797827503293_file_00000000b1048210a7589bb415e09d67.png",
       "size": 1872942,
       "addedAt": 1797827503293
+    },
+    {
+      "id": "caption_1798029927810",
+      "category": "caption",
+      "type": "caption",
+      "name": "তুমি নাই",
+      "text": "তুমি নাই",
+      "captionCategory": "ভালোবাসা",
+      "size": 0,
+      "addedAt": 1798029927810
     }
   ]
 }
